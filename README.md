@@ -126,3 +126,4 @@ Place a `1200 × 630 px` image at `public/og-image.png` before going live. It is
 ## Rate Limiting
 
 The contact API uses a simple in-memory Map limited to **5 requests per IP per 10 minutes**. This works per serverless instance. For multi-instance production traffic, replace the `rateLimitStore` block in `app/api/contact/route.ts` with [Upstash Redis Rate Limit](https://upstash.com/docs/redis/sdks/ratelimit-ts/overview).
+ls -la
