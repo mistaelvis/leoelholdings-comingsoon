@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply font-body text-charcoal bg-white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ffaa00;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    font-family: var(--font-poppins), sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #ffaa00;
+    letter-spacing: 0.2em;
+    font-size: 12px;
+  }
+
+  .field-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #d1d5db;
+    border-radius: 0;
+    padding: 12px 0;
+    font-size: 14px;
+    color: #000;
+    font-family: var(--font-open-sans), sans-serif;
+    transition: border-color 200ms ease, border-bottom-width 200ms ease;
+    outline: none;
+  }
+
+  .field-input::placeholder {
+    color: #9ca3af;
+  }
+
+  .field-input:focus {
+    border-bottom: 2px solid #141468;
+  }
+
+  .field-input.has-error {
+    border-bottom: 2px solid #ef4444;
+  }
+
+  .field-input:focus.has-error {
+    border-bottom: 2px solid #ef4444;
+  }
+
+  select.field-input {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer;
+    padding-right: 28px;
+  }
+}
